@@ -4,6 +4,7 @@
 // CORRIGÉ : Ajout des options spéciales (yeux différents, taches de naissance)
 // CORRIGÉ : Priorité absolue aux options spéciales avec renfort vidéo
 // CORRIGÉ : Intégration du MODE ANIMAL (chatte, tigresse, panthère, lionne, lapine)
+// CORRIGÉ : Mains peintes visibles pendant TOUTE la PARTIE 1 (couleurs ne disparaissent pas)
 
 console.log("🚀 Chargement de script.js...");
 
@@ -652,13 +653,21 @@ RENDU PHOTOGRAPHIQUE AUTHENTIQUE :
 Expression ${seductionPhrase} : elle joue avec le spectateur, le captive, le séduit
 Regards complices et coquins
 
-LES MAINS PEINTES (COULEURS ANNONÇATRICES) :
-- Paume gauche : peinture ${this.userData.leftPalmColorName}
-- Paume droite : peinture ${this.userData.rightPalmColorName}
-- Poudre scintillante sur les doigts
-- Les deux couleurs restent parfaitement distinctes et ne se mélangent pas
-- Elle joue avec ses mains face caméra, les tourne, les admire
+🖐️🖐️🖐️ MAINS PEINTES - VISIBLES PENDANT TOUTE LA PARTIE 1 🖐️🖐️🖐️
+COULEURS ANNONÇATRICES (RESTENT VISIBLES EN PERMANENCE) :
+- Paume GAUCHE : peinture ${this.userData.leftPalmColorName} (COULEUR RESTE VISIBLE)
+- Paume DROITE : peinture ${this.userData.rightPalmColorName} (COULEUR RESTE VISIBLE)
+- Poudre scintillante sur les doigts (VISIBLE À CHAQUE MOUVEMENT)
+- Les deux couleurs restent parfaitement distinctes et ne se mélangent PAS
+- ELLE GARDE SES MAINS VISIBLES PENDANT TOUTE LA DANSE
+- Elle joue avec ses mains face caméra, les tourne, les admire - LES COULEURS RESTENT
 - Ces deux couleurs annoncent les teintes dominantes de sa future tenue
+
+⚠️ IMPORTANT - PENDANT TOUTE LA PARTIE 1 :
+- LES COULEURS DES PAUMES SONT VISIBLES EN PERMANENCE
+- JAMAIS les couleurs ne disparaissent ou ne s'effacent
+- La peinture reste INTACTE et VIBRANTE du début à la fin
+- Même quand elle danse, les paumes colorées sont TOUJOURS visibles
 
 TENUE DE DÉPART (SERA COMPLÈTEMENT REMPLACÉE) :
 - Haut : ${this.userData.startingOutfit.top}
@@ -669,9 +678,13 @@ TENUE DE DÉPART (SERA COMPLÈTEMENT REMPLACÉE) :
 DANSE AVANT TRANSFORMATION - MOUVEMENTS PRÉCIS :
 La personne exécute une danse ${country.dance} sensuelle et ${seductionPhrase} :
     - ${danceMovesText}
+    - Elle montre RÉGULIÈREMENT ses paumes colorées à la caméra
+    - Les couleurs ${this.userData.leftPalmColorName} et ${this.userData.rightPalmColorName} sont TOUJOURS visibles
 
 GESTES DE SÉDUCTION :
 ${gesturesText}
+- Elle tend SES MAINS PEINTES vers la caméra pour bien montrer les couleurs
+- Les paumes colorées restent VISIBLES dans tous ses gestes
 
 JEUX DE REGARDS :
 - Elle fixe la caméra droit dans les yeux
@@ -1520,4 +1533,4 @@ window.initCharacters = initCharacters;
 window.displayPrompt = displayPrompt;
 window.updateRecap = updateRecap;
 
-console.log("📦 script.js chargé avec TOUS les effets - MODE ANIMAL INTÉGRÉ");
+console.log("📦 script.js chargé avec TOUS les effets - MODE ANIMAL INTÉGRÉ - MAINS PEINTES CORRIGÉES");
